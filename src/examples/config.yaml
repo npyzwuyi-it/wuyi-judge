@@ -1,0 +1,36 @@
+workers: 1
+checker: ignore_trailing_space
+output_limit_bytes: 67108864
+compare_max_bytes: 16777216
+
+python:
+  target_version: "3.7"
+  allow_version_mismatch: true
+  require_exact_version: false
+
+languages:
+  cpp:
+    compiler: g++
+    std: c++14
+    flags: ["-O2", "-static"]
+    extension: .cpp
+  python:
+    extension: .py
+
+problems:
+  - id: "A"
+    name: 114514aaa
+    title: "约定"
+    languages: [cpp, python]
+    default_time_limit_ms: 1000
+    default_memory_limit_mb: 512
+    limits:
+      python:
+        time_limit_ms: 2500
+        memory_limit_mb: 512
+    checker: ignore_trailing_space
+    testcases:
+      - id: 1
+        input: data/114514aaa/1.in
+        answer: data/114514aaa/1.out
+        score: 4
