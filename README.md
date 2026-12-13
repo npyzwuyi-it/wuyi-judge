@@ -310,6 +310,14 @@ python judge_gui.py
 
 ## 贡献
 
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="11.11%"><a href="https://github.com/jiugulixiaoniu"><img width=110 height=110 alt="image" src="https://avatars.githubusercontent.com/u/172874396" /><br /><sub><b>jiugulixiaoniu</b></sub></a><br /><a href="#content-jiugulixiaoniu" title="Content">🖋</a> <a href="#code-jiugulixiaoniu" title="Code">💻</a> <a href="#maintenance-jiugulixiaoniu" title="Maintenance">🚧</a></td>
+    </tr>
+  </tbody>
+</table>
+
 欢迎提交 Issue 或 Pull Request。提交前请确保：
 
 - 不包含真实选手信息、比赛数据或密钥；
@@ -637,6 +645,14 @@ Module responsibilities:
 This repository does not yet include a `LICENSE` file. Before publishing, add a license appropriate for your contest or organization (for example, MIT or Apache-2.0).
 
 ## Contributing
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="11.11%"><a href="https://github.com/jiugulixiaoniu"><img width=110 height=110 alt="image" src="https://avatars.githubusercontent.com/u/172874396" /><br /><sub><b>jiugulixiaoniu</b></sub></a><br /><a href="#content-jiugulixiaoniu" title="Content">🖋</a> <a href="#code-jiugulixiaoniu" title="Code">💻</a> <a href="#maintenance-jiugulixiaoniu" title="Maintenance">🚧</a></td>
+    </tr>
+  </tbody>
+</table>
 
 Issues and pull requests are welcome. Before submitting:
 
