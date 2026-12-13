@@ -1,6 +1,6 @@
 # Wuyi-judge
 
-Wuyi-judge 是一个离线、配置驱动的编程题测评机，面向 OI++ 杯信息学与计算机操作比赛。读取评卷组按准考证号收集的 C++ / Python 源文件，按题目配置和测试点独立运行，统一输出成绩、用时、测试点状态和错误摘要。
+Wuyi-judge 是一个离线、配置驱动的编程题测评机，面向 信息学OI 比赛。读取评卷组按准考证号收集的 C++ / Python 源文件，按题目配置和测试点独立运行，统一输出成绩、用时、测试点状态和错误摘要。
 
 An offline, configuration-driven judge for C++14 / Python programming contests. Standard input/output only — no `freopen` injection, no network access.
 
