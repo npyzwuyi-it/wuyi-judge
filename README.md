@@ -294,8 +294,6 @@ python judge_gui.py
 
 ## 文档
 
-- [详细操作手册](docs/zh-CN/manual.md)：目录约定、全部配置字段、图形界面、命令行、输出说明、FAQ。
-- [Wuyi-judge 项目文档（分目录版）](docs/zh-CN/guide.md)：按章节组织的 Markdown 文档，可直接导入 Word 生成目录。
 - [英文文档索引](docs/README.md)：英文版详细文档（`docs/`）。
 - `screenshots/`：界面截图。
 
