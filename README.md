@@ -295,7 +295,6 @@ python judge_gui.py
 ## 文档
 
 - [英文文档索引](docs/README.md)：英文版详细文档（`docs/`）。
-- `screenshots/`：界面截图。
 
 ## 安全与离线
 
@@ -624,8 +623,6 @@ Module responsibilities:
 - [Output files](docs/outputs.md)
 - [Development guide](docs/development.md)
 - [FAQ](docs/faq.md)
-- [中文使用手册](docs/zh-CN/manual.md)
-- [中文项目文档](docs/zh-CN/guide.md)
 
 ## Security and offline operation
 
