@@ -74,6 +74,8 @@ python judge.py --config config.yaml --submissions submissions --data data --che
 
 ## 目录结构
 
+<img width="1053" height="276" alt="adcb1f3f-19c7-405a-a404-ed5ae7faab3b" src="https://github.com/user-attachments/assets/4e1fa24e-c1b9-46ef-9de6-0c250be2dc3c" />
+
 ```text
 .
 ├─judge.py                 # 命令行入口
@@ -113,7 +115,7 @@ python judge.py --config config.yaml --submissions submissions --data data --che
 
 ```text
 submissions/
-├─C language/              # 等价于 C++，也可命名为 C++/
+├─C language/              # 等价于 C++，也可命名为 C++
 │  └─ny-0001/
 │        crystal.cpp
 │        subway.cpp
@@ -208,6 +210,8 @@ problems:
 4. 题目 `default_time_limit_ms` / `default_memory_limit_mb`
 
 ## 评测状态
+
+<img width="1731" height="165" alt="a38e66e0-9cb9-4df6-9418-e9cfc76178dd" src="https://github.com/user-attachments/assets/e6aa4616-452e-4861-a1b2-4b53c643fc4b" />
 
 | 状态 | 含义 |
 |---|---|
